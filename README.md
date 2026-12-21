@@ -6,10 +6,15 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
   <a href="https://github.com/carlos0ff/formacao-laravel/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/formacao-laravel?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
+  <img src="https://img.shields.io/badge/Blade-B62920?style=for-the-badge&logo=laravel&logoColor=white" alt="Blade">
   <a href="https://github.com/carlos0ff/formacao-laravel/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/formacao-laravel?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
+  <img src="https://img.shields.io/badge/SQLite-13547A?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
   <a href="https://github.com/carlos0ff/formacao-laravel/issues"><img src="https://img.shields.io/github/issues/carlos0ff/formacao-laravel?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
+  <img src="https://img.shields.io/badge/Vite-6156CF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-f0883e?style=for-the-badge&labelColor=1f2328&logo=opensourceinitiative&logoColor=42b66b" alt="Licença MIT"></a>
+  <img src="https://img.shields.io/badge/PHPUnit-3555A2?style=for-the-badge&logo=php&logoColor=white" alt="PHPUnit">
 </p>
 
 # Formação Laravel
