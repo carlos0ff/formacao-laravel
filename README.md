@@ -26,7 +26,9 @@
   <a href="#licença">Licença</a>
 </p>
 
-O **Formação Laravel** reúne meus estudos do framework, das primeiras rotas às APIs e aos testes automatizados. Desenvolvo os exercícios sem uso de IA para praticar cada etapa da implementação.
+O **Formação Laravel** reúne meus estudos do framework, das primeiras rotas às APIs e aos testes automatizados. Desenvolvo os exercícios para praticar cada etapa da implementação.
+
+> **Uso de IA** — Desenvolvo o código do projeto sem IA. Usei IA para criar as imagens e editar este README.
 
 ## Trilha de estudos
 
