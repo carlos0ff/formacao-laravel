@@ -1,71 +1,69 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./.github/formacao-laravel-banner-dark.png">
-    <img src="./.github/formacao-laravel-banner.png" alt="Formação Laravel: dos fundamentos ao avançado, estudos e exercícios práticos sem uso de IA">
-  </picture>
+  <img src="./.github/formacao-laravel-banner.svg" width="100%" alt="Formação Laravel — Das primeiras rotas aos testes de aplicação">
 </p>
 
 <p align="center">
-  <a href="https://github.com/carlos0ff/formacao-laravel/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/formacao-laravel?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
-  <a href="https://github.com/carlos0ff/formacao-laravel/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/formacao-laravel?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
-  <a href="https://github.com/carlos0ff/formacao-laravel/issues"><img src="https://img.shields.io/github/issues/carlos0ff/formacao-laravel?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
-  <a href="./LICENSE"><img src="https://img.shields.io/static/v1?label=LICENSE&message=MIT&color=f0883e&labelColor=1f2328&style=for-the-badge&logo=opensourceinitiative" alt="Licença: MIT"></a>
-  <img src="https://img.shields.io/static/v1?label=Laravel&message=13&color=FF2D20&labelColor=1f2328&style=for-the-badge&logo=laravel" alt="Laravel 13">
-  <img src="https://img.shields.io/static/v1?label=Linguagem&message=PHP&color=777BB4&labelColor=1f2328&style=for-the-badge&logo=php" alt="Linguagem: PHP">
+  <a href="https://github.com/carlos0ff/formacao-laravel/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/formacao-laravel?style=for-the-badge&labelColor=1f2328&label=stars&logo=github&logoColor=white&color=e3b341" alt="stars"></a>
+  <a href="https://github.com/carlos0ff/formacao-laravel/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/formacao-laravel?style=for-the-badge&labelColor=1f2328&label=forks&logo=git&logoColor=F05032&color=2f81f7" alt="forks"></a>
+  <a href="https://github.com/carlos0ff/formacao-laravel/issues"><img src="https://img.shields.io/github/issues/carlos0ff/formacao-laravel?style=for-the-badge&labelColor=1f2328&label=issues&logo=github&logoColor=white&color=3fb950" alt="issues"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-f0883e?style=for-the-badge&labelColor=1f2328&logo=opensourceinitiative&logoColor=42b66b" alt="Licença MIT"></a>
+  <img src="https://img.shields.io/badge/Linguagem-PHP-777BB4?style=for-the-badge&labelColor=1f2328&logo=php" alt="PHP">
 </p>
 
-# Formação Laravel
+<p align="center">
+  <img src="https://img.shields.io/badge/Laravel%2013-e53627?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 13">
+  <img src="https://img.shields.io/badge/Blade-a82e23?style=for-the-badge&logo=laravel&logoColor=white" alt="Blade">
+  <img src="https://img.shields.io/badge/SQLite-135d85?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Vite-7356c5?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/PHPUnit-43568d?style=for-the-badge&logo=php&logoColor=white" alt="PHPUnit">
+</p>
 
-Repositório dedicado aos estudos de **Laravel**, desde os fundamentos do framework até conceitos avançados, com exemplos práticos e exercícios desenvolvidos durante o aprendizado, sem uso de IA.
+<p align="center">
+  <a href="#trilha-de-estudos">Trilha de estudos</a> ·
+  <a href="#execução-local">Execução local</a> ·
+  <a href="#testes">Testes</a> ·
+  <a href="#autor">Autor</a> ·
+  <a href="#licença">Licença</a>
+</p>
 
-## 🎯 O que será estudado
+O **Formação Laravel** reúne meus estudos do framework, das primeiras rotas às APIs e aos testes automatizados. Desenvolvo os exercícios sem uso de IA para praticar cada etapa da implementação.
 
-- Rotas, controllers e middlewares
-- Views com Blade e componentes
-- Banco de dados com migrations, seeders e factories
-- Eloquent ORM e relacionamentos
-- Validação de formulários e Form Requests
-- Autenticação e autorização
-- Filas, eventos e jobs
-- APIs REST com Laravel
-- Testes com PHPUnit
-- Front-end com Vite
+## Trilha de estudos
 
-## 🧰 Tecnologias
+| Etapa | Conteúdo planejado | Exercício sugerido |
+| --- | --- | --- |
+| 01 · Requisições | Rotas, controllers e middlewares | Seguir uma requisição até a resposta |
+| 02 · Interface | Blade, componentes e Vite | Reutilizar um formulário em duas páginas |
+| 03 · Persistência | SQLite, migrações, seeders, factories e Eloquent | Relacionar duas tabelas e consultar seus registros |
+| 04 · Validação | Form Requests, autenticação e autorização | Restringir a edição ao autor do registro |
+| 05 · Processamento | Eventos, filas e jobs | Processar uma notificação em segundo plano |
+| 06 · API e testes | API REST e PHPUnit | Testar uma resposta válida e um erro de validação |
 
-| Tecnologia | Uso |
-|---|---|
-| PHP 8.3+ | Linguagem |
-| Laravel 13 | Framework |
-| SQLite | Banco de dados local |
-| Blade | Views |
-| Vite | Build do front-end |
-| PHPUnit | Testes |
-| Laravel Pint | Padrão de código |
+## Execução local
 
-## ⚙️ Como rodar
-
-Pré-requisitos: **PHP 8.3+**, **Composer** e **Node.js**.
+Para uma instalação nova, use PHP 8.4.1 ou superior com PDO SQLite, Composer, Node.js 22.12 ou superior e npm.
 
 ```bash
 git clone https://github.com/carlos0ff/formacao-laravel.git
 cd formacao-laravel
-
 composer setup
 composer dev
 ```
 
-O `composer setup` instala as dependências, cria o `.env`, gera a chave e roda as migrations. O `composer dev` sobe o servidor, a fila, os logs e o Vite juntos.
+O script `setup` instala as dependências, prepara o arquivo `.env`, gera a chave da aplicação, executa as migrações e compila o frontend. Para voltar ao projeto depois, execute apenas `composer dev` e abra [localhost:8000](http://localhost:8000).
 
-A aplicação fica em `http://localhost:8000`.
+Para o primeiro exercício, siga a rota `/` em [routes/web.php](./routes/web.php) até a view `welcome`. Altere um texto na página e confira o resultado no navegador.
 
-## 🧪 Testes
+## Testes
+
+Em outro terminal, na raiz do repositório, execute os testes e confira o estilo do código com o Laravel Pint.
 
 ```bash
 php artisan test
+./vendor/bin/pint --test
 ```
 
-## Autor 👨‍💻
+## Autor
 
 | [<img src="https://avatars.githubusercontent.com/u/49466705?s=115" width="115" /><br /><sub>@carlos0ff</sub>](https://github.com/carlos0ff) |
 |:-:|
