@@ -1,12 +1,8 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./.github/wordmark-dark.svg">
-    <img src="./.github/wordmark.svg" width="640" alt="Formação Laravel">
+    <img src="./.github/wordmark.svg" width="640" alt="Formação Laravel — Das primeiras rotas aos testes em Laravel">
   </picture>
-</p>
-
-<p align="center">
-  Estudos de Laravel, das primeiras rotas aos testes automatizados.
 </p>
 
 <p align="center">
