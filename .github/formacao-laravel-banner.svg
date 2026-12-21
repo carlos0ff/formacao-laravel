@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title">
+<title id="title">Formação Laravel — Das primeiras rotas aos testes de aplicação</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".28"><stop stop-color="#281329"/><stop offset="1" stop-color="#702331"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.5" fill="#ff967a" opacity=".21"/></pattern>
+</defs>
+<style>
+.ring{opacity:0}
+@media(prefers-reduced-motion:no-preference){
+.route{stroke-dasharray:100 100;animation:trace 4s linear infinite}@keyframes trace{0%{stroke-dashoffset:100}75%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+.ring{animation:ping 4s ease-out infinite}
+@keyframes ping{0%{transform:scale(.95);opacity:1}23%,100%{transform:scale(1.78);opacity:0}}
+}
+</style>
+<rect width="1120" height="300" rx="26" fill="url(#bg)"/>
+<rect x="639" y="15" width="464" height="270" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="51" y="150" fill="#fff" font-size="68" font-weight="bold" letter-spacing="-3" textLength="550" lengthAdjust="spacingAndGlyphs">Formação <tspan fill="#ff967a">Laravel</tspan></text>
+<text x="55" y="211" font-size="26" fill="#f2f1fc">Das primeiras rotas aos testes de aplicação</text>
+<path d="M702 218H807V150H918V82H1034" fill="none" stroke="#915664" stroke-width="8" stroke-linejoin="round"/><path class="route" d="M702 218H807V150H918V82H1034" pathLength="100" fill="none" stroke="#ff9676" stroke-width="8" stroke-linejoin="round"/><g transform="translate(702 218)"><circle class="ring" r="24" stroke="#ffba83" stroke-width="2" fill="none" style="animation-delay:0s"/><circle r="24" fill="#fa513f"/><path d="M-10 0L-3 7 11-8" stroke="white" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(807 150)"><circle class="ring" r="24" stroke="#ffba83" stroke-width="2" fill="none" style="animation-delay:1.1s"/><circle r="24" fill="#fa513f"/><path d="M-10 0L-3 7 11-8" stroke="white" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(918 82)"><circle class="ring" r="24" stroke="#ffba83" stroke-width="2" fill="none" style="animation-delay:2.3s"/><circle r="24" fill="#fa513f"/><path d="M-10 0L-3 7 11-8" stroke="white" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(1034 82)"><circle class="ring" r="24" stroke="#ffba83" stroke-width="2" fill="none" style="animation-delay:3s"/><circle r="24" fill="#ffbe81"/><path d="M-10 0L-3 7 11-8" stroke="#592441" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</svg>
