@@ -1,11 +1,9 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./.github/laravel-developer-dark.svg">
-    <img src="./.github/laravel-developer-light.svg" width="640" alt="Laravel Developer">
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/wordmark-dark.svg">
+    <img src="./.github/wordmark.svg" width="640" alt="Formação Laravel — Das primeiras rotas aos testes em Laravel">
   </picture>
 </p>
-
-<p align="center">Meus estudos em Laravel, das primeiras rotas aos testes de APIs.</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
