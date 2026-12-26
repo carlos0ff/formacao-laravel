@@ -25,3 +25,10 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Banners do README
+/.github/formacao-laravel-banner-dark.png
+/.github/formacao-laravel-banner.png
+/.github/formacao-laravel-banner.svg
+/.github/wordmark-dark.svg
+/.github/wordmark.svg
