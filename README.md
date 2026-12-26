@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./.github/wordmark-dark.svg">
-    <img src="./.github/wordmark.svg" width="640" alt="Formação Laravel — Das primeiras rotas aos testes em Laravel">
+    <img src="./.github/wordmark.svg" width="640" alt="Laravel Developer — Das primeiras rotas aos testes em Laravel">
   </picture>
 </p>
 
