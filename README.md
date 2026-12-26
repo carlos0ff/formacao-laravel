@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./.github/laravel-developer-dark.svg?v=d5597963ef">
-    <img src="./.github/laravel-developer-light.svg?v=d5597963ef" width="640" alt="Laravel Developer — Das primeiras rotas em Laravel às APIs com testes automatizados">
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/laravel-developer-dark.svg?v=wave1">
+    <img src="./.github/laravel-developer-light.svg?v=wave1" width="640" alt="Laravel Developer — Das primeiras rotas em Laravel às APIs com testes automatizados">
   </picture>
 </p>
 
